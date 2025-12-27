@@ -1,0 +1,3 @@
+../Core/Src/BPM180.c:14:6:BMP180_GetCalibration	48	static
+../Core/Src/BPM180.c:32:6:BMP180_Init	16	static
+../Core/Src/BPM180.c:38:6:BMP180_Read	88	static
